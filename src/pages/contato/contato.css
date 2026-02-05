@@ -1,0 +1,149 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f2f2f2;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background: #800000; 
+    color: rgb(224, 224, 224);
+    padding: 20px;
+    text-align: center;
+}
+
+.container1 {
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 12px rgba(0,0,0,0.25);
+}
+
+h2 {
+    color: #c40000;
+    margin-bottom: 10px;
+}
+
+label {
+    font-weight: bold;
+    color: #333;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    margin-bottom: 18px;
+    border: 1px solid #777;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+input[type="radio"] {
+    width: auto;
+    margin-right: 6px;
+}
+
+input[type="checkbox"] {
+    width: auto;
+    margin-right: 6px;
+}
+
+button {
+    background: #c40000;
+    border: none;
+    padding: 14px 25px;
+    color: white;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #900000;
+}
+
+.radio-group, .checkbox-group {
+    margin-bottom: 20px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #555;
+}
+
+
+/* Tabela de Horários Styling */
+.schedule-card h3 {
+    color: #800000;
+    font-size: 1.75rem;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #c4000030;
+    padding-bottom: 8px;
+}
+
+.schedule-card p {
+    margin-bottom: 20px;
+    color: #555;
+}
+
+.schedule-card table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+.schedule-card th, .schedule-card td {
+    border: 1px solid #f2f2f2;
+    padding: 12px;
+    text-align: left;
+}
+
+.schedule-card thead th {
+    background-color: #c40000;
+    color: white;
+    font-weight: 700;
+}
+
+.schedule-card tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.schedule-card tbody tr:hover {
+    background-color: #f0f0f0;
+}
+
+.schedule-card .note {
+    padding: 15px;
+    background-color: #fff3cd;
+    color: #856404;
+    border-radius: 8px;
+    border: 1px solid #ffeeba;
+    font-size: 0.9rem;
+}
+
+/* Footer Styles */
+footer {
+    padding: 20px;
+    color: white;
+    background-color: #333;
+    margin-top: 40px;
+    text-align: center; /* Garantindo que o texto dentro do footer fique centralizado */
+}
+
+
+/* Responsividade (Ajustes para telas pequenas) */
+@media (max-width: 768px) {
+    header .container {
+        flex-direction: column;
+        gap: 15px;
+    }
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 5px;
+    }
+}

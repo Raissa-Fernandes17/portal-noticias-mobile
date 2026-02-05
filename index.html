@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portal de Notícias</title>
+    <link rel="stylesheet" href="/src/styles/global.css" />
+    <link rel="stylesheet" href="/src/pages/jogos/jogos.css" />
+    <link rel="stylesheet" href="/src/pages/contato/contato.css" />
+    <link rel="stylesheet" href="/src/pages/noticia/noticia.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <div class="logo">
+          <i class="fas fa-newspaper" aria-hidden="true"></i>
+          <span class="sr-only">Notícias</span>
+
+          <h1>Radar News</h1>
+        </div>
+        <nav>
+          <ul>
+            <li><a href="/src/pages/jogos/jogos.html" class="btn btn-cta">Jogos</a></li>
+            <li><a href="/src/pages/noticia/noticia.html" class="btn btn-cta">Notícias</a></li>
+            <li><a href="/src/pages/economia/economia.html" class="btn btn-cta">Economia</a></li>
+            <li><a href="/src/pages/esportes/esportes.html" class="btn btn-cta">Esportes</a></li>
+            <li><a href="/src/pages/contato/contato.html" class="btn btn-cta">CONTATO</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <section id="inicio" class="hero">
+      <div class="container">
+        <p class="tagline">
+          Transparência, ética e profissionalismo em cada notícia.
+        </p>
+        <h2>Informação com rigor e veracidade.</h2>
+        <a href="#servicos" class="btn btn-principal">Nosso Conteúdo</a>
+      </div>
+    </section>
+    
+    <section id="servicos" class="section-servicos">
+        
+      <div class="container">
+        <h2>Últimas Notícias e Análises</h2>
+
+        <section class="noticias-listagem">
+          <article class="noticia-listagem-card">
+            <div class="card-imagem">
+              <img
+                src="/src/assets/imagens/img/policias.avif"
+                alt="Pichação em muro e policiais"
+              />
+            </div>
+
+            <div class="card-conteudo">
+              <span class="card-categoria">Em Política</span>
+              <h3>
+                <a href="/src/pages/noticia/noticia.html"
+                  >20 cidades mais violentas vivem guerra entre facções; veja
+                  lista</a
+                >
+              </h3>
+              <ul class="card-bullets">
+                <li>
+                  Estupros crescem, e facções submetem mulheres a normas de
+                  conduta
+                </li>
+              </ul>
+              <p class="card-meta">Há 4 horas</p>
+            </div>
+          </article>
+
+          <hr class="card-separador" />
+
+          <article class="noticia-listagem-card">
+            <div class="card-imagem">
+              <img
+                src="/src/assets/imagens/img/politica.avif"
+                alt="Combate a facções criminosas"
+              />
+            </div>
+
+            <div class="card-conteudo">
+              <span class="card-categoria">Em Política</span>
+              <h3>
+                <a href="noticia-categoria"
+                  >Projeto aprovado na Câmera asfixia a PF e a Receita, diz
+                  Haddad</a
+                >
+              </h3>
+
+              <ul class="card-bullets">
+                <li>O que o governo propôs e o que foi aprovado</li>
+                <li>Placar foi de 370 a 110: veja como cada deputado votou</li>
+              </ul>
+
+              <p class="card-meta">Há 52 minutos- Em Política</p>
+            </div>
+          </article>
+        </section>
+        <section class="noticias-listagem">
+          <article class="noticia-listagem-card">
+            <div class="card-imagem">
+              <img src="/src/assets/imagens/img/economia.avif" alt="Estados e Municipios" />
+            </div>
+
+            <div class="card-conteudo">
+              <span class="card-categoria">Em economia</span>
+              <h3>
+                <a href="noticia-categoria"
+                  >18 fundos de pensão têm R$ 1,86 bilhão aplicativos no Master;
+                  veja lista</a
+                >
+              </h3>
+
+              <ul class="card-bullets">
+                <li>5 Municipios de SP investiram R$ 218 milhões no banco</li>
+              </ul>
+
+              <p class="card-meta">Há 16 minutos- Em economia</p>
+            </div>
+          </article>
+
+          <hr class="card-separador" />
+
+          <article class="noticia-listagem-card">
+            <div class="card-imagem">
+              <img src="/src/assets/imagens/img/ibge.avif" alt="Processo seletivo do IBGE" />
+            </div>
+
+            <div class="card-conteudo">
+              <span class="card-categoria">Em Política</span>
+              <h3>
+                <a href="noticia-categoria"
+                  >IBGE publica edital para concurso com mais de 9 mil vagas;
+                  veja as questões anuladas</a
+                >
+              </h3>
+
+              <p class="card-meta">Há 4 horas- Em Política</p>
+            </div>
+          </article>
+
+          <hr class="card-separador" />
+
+          <article class="noticia-listagem-card">
+            <div class="card-imagem">
+              <img src="/src/assets/imagens/img/fogo.avif" alt="Processo seletivo do IBGE" />
+            </div>
+
+            <div class="card-conteudo">
+              <span class="card-categoria">Em Política</span>
+              <h3>
+                <a href="noticia-categoria"
+                  >Fogo em Hong kong destroí complexo de arranha céus</a
+                >
+              </h3>
+
+              <ul class="card-bullets">
+                <li>Ao menos 13 morrem, inclusive um bombeiro</li>
+              </ul>
+
+              <p class="card-meta">Há 8 horas- Em Política</p>
+            </div>
+          </article>
+
+          <hr class="card-separador" />
+
+          <article class="noticia-listagem-card">
+            <div class="card-imagem">
+              <img src="/src/assets/imagens/img/vorcaro.avif" alt="Vorcaro comprou mansão em Miami" />
+            </div>
+
+            <div class="card-conteudo">
+              <span class="card-categoria">Em Economia</span>
+              <h3>
+                <a href="/src/pages/noticia/noticia.html"
+                  >Vorcaro comprou mansão de R$460 mil em Miami, diz site</a
+                >
+              </h3>
+
+              <ul class="card-bullets">
+                <li>Ida para presídio transtorna Vorcaro</li>
+              </ul>
+
+              <p class="card-meta">Há 1 hora- Em Economia</p>
+            </div>
+          </article>
+
+          <hr class="card-separador" />
+
+          <article class="noticia-listagem-card">
+            <div class="card-imagem">
+              <img src="/src/assets/imagens/img/menino.avif" alt="Processo seletivo do IBGE" />
+            </div>
+
+            <div class="card-conteudo">
+              <span class="card-categoria">Em Política</span>
+              <h3>
+                <a href="/src/pages/noticia/noticia.html"
+                  >Brasileira com elo na Casa Branca é presa pela imigração</a
+                >
+              </h3>
+
+              <ul class="card-bullets">
+                <li>ICE: "imigração ilegal com antecedentes criminais"</li>
+              </ul>
+
+              <p class="card-meta">Há 2 horas- Em Política</p>
+            </div>
+          </article>
+
+          
+          <hr class="card-separador" />
+
+          <article class="noticia-listagem-card">
+            <div class="card-imagem">
+              <img src="/src/assets/imagens/img/trump.avif" alt="Processo seletivo do IBGE" />
+            </div>
+
+            <div class="card-conteudo">
+              <span class="card-categoria">Em Política</span>
+              <h3>
+                <a href="/src/pages/noticia/noticia.html"
+                  >Governo Trump suspende todas as solicitações de imigração de 19 países</a
+                >
+              </h3>
+
+              <ul class="card-bullets">
+                <li>Novas restrições dos EUA se aplicam a cidadãos de países que já estavam sujeitos a uma proibição parcial de viagem em junho</li>
+              </ul>
+
+              <p class="card-meta">Há 7 horas- Em Política</p>
+            </div>
+          </article>
+
+               <hr class="card-separador" />
+
+          <article class="noticia-listagem-card">
+            <div class="card-imagem">
+              <img src="/src/assets/imagens/img/lula.avif" alt="Processo seletivo do IBGE" />
+            </div>
+
+            <div class="card-conteudo">
+              <span class="card-categoria">Em Política</span>
+              <h3>
+                <a href="/src/pages/noticia/noticia.html"
+                  >Lula sobre indicação de Messias ao STF: 'Não sei por que foi transformado em um problema político dessa monta</a
+                >
+              </h3>
+
+              <ul class="card-bullets">
+                <li>Presidente disse não entender a polêmica em torno do nome de Messias para o STF. Nessa terça (2), Alcolumbre...</li>
+              </ul>
+
+              <p class="card-meta">Há 1 horas- Em Política</p>
+            </div>
+          </article>
+
+               <hr class="card-separador" />
+
+          <article class="noticia-listagem-card">
+            <div class="card-imagem">
+              <img src="/src/assets/imagens/img/militar.avif" alt="Processo seletivo do IBGE" />
+            </div>
+
+            <div class="card-conteudo">
+              <span class="card-categoria">Em Política</span>
+              <h3>
+                <a href="/src/pages/noticia/noticia.html"
+                  >Medo da polícia de Trump leva brasileiros a abandonar o sonho americano pela metade e voltar ao país</a
+                >
+              </h3>
+
+              <ul class="card-bullets">
+                <li>Pesquisa aponta que um em cada cinco imigrantes nos EUA afirma conhecer alguém que foi preso, detido ou deportado desde janeiro. Brasileiros relatam receio de serem detidos.</li>
+              </ul>
+
+              <p class="card-meta">Há 4 horas- Em Política</p>
+            </div>
+          </article>
+           <hr class="card-separador" />
+
+          <article class="noticia-listagem-card">
+            <div class="card-imagem">
+              <img src="/src/assets/imagens/img/presa carro.avif" alt="Processo seletivo do IBGE" />
+            </div>
+
+            <div class="card-conteudo">
+              <span class="card-categoria">Em Política</span>
+              <h3>
+                <a href="/src/pages/noticia/noticia.html"
+                  >Mulher fica presa às ferragens após acidente com três carros em Rio Branco</a
+                >
+              </h3>
+
+              <ul class="card-bullets">
+                <li>Vítima foi retirada pelo Corpo de Bombeiros Militar após ficar presa dentro do veículo.</li>
+              </ul>
+
+              <p class="card-meta">Há 6 horas- Em Política</p>
+            </div>
+          </article>
+
+           <hr class="card-separador" />
+
+          <article class="noticia-listagem-card">
+            <div class="card-imagem">
+              <img src="/src/assets/imagens/img/casaaa.avif" alt="Processo seletivo do IBGE" />
+            </div>
+
+            <div class="card-conteudo">
+              <span class="card-categoria">Em Política</span>
+              <h3>
+                <a href="/src/pages/noticia/noticia.html"
+                  >My Family Cinema e BTV: cerco ao 'gatonet' derruba milhares de sites e apps piratas no Brasil</a
+                >
+              </h3>
+
+              <ul class="card-bullets">
+                <li>Duas operações, uma na Argentina e outra no Brasil, tiraram 558 serviços do ar desde a última quinta-feira (27)</li>
+              </ul>
+
+              <p class="card-meta">Há 10 horas- Em Política</p>
+            </div>
+          </article>
+           <hr class="card-separador" />
+
+          <article class="noticia-listagem-card">
+            <div class="card-imagem">
+              <img src="/src/assets/imagens/img/fogoooo.avif" alt="Processo seletivo do IBGE" />
+            </div>
+
+            <div class="card-conteudo">
+              <span class="card-categoria">Em Política</span>
+              <h3>
+                <a href="/src/pages/noticia/noticia.html"
+                  >Ceasa tem galpão atingido por incêndio de grandes proporções; 4 bombeiros são atendidos</a
+                >
+              </h3>
+
+              <ul class="card-bullets">
+                <li>Segundo testemunhas, o fogo teve início em uma loja de alimentos e se propagou rapidamente para estabelecimentos vizinhos </li>
+              </ul>
+
+              <p class="card-meta">Há 8 horas- Em Política</p>
+            </div>
+          </article>
+
+
+
+        </section>
+        </div>
+
+
+
+        <div class="container2">
+        <section id="comentarios" class="section-comentarios">
+          <div class="container">
+            <h2>
+              Tudo o que acontece no esporte, você acompanha aqui em tempo real.
+            </h2>
+
+            <div class="news-card">
+              <img src="/src/assets/imagens/img/neymar.avif" alt="Imagem da notícia" />
+              <div class="news-content">
+                <h4>
+                  Drama: Neymar soma lesões no Santos, tem futuro em xeque e vê
+                  Copa ameaçada
+                </h4>
+                <p class="source">Santos • ge</p>
+              </div>
+            </div>
+
+            <div class="grid-comentarios">
+              <div class="comentario-card">
+                <div class="estrelas">
+                <img
+                  src="/src/assets/imagens/img/gremio.avif"
+                  class="card-img"
+                  alt="Imagem da notícia"
+                />
+                </div>
+                <p1
+                  >Abel diz que "muita coisa mudou" após São Paulo x
+                  Palmeiras</p1
+                >
+                <p class="autor">- Esportes</p>
+                <a
+                  href="/src/pages/noticia/noticia.html"
+                  class="text-secondary font-semibold hover:text-primary transition duration-300 text-sm"
+                >
+                  Continuar lendo &rarr;
+                </a>
+              </div>
+            </div>
+
+
+            <div class="grid-comentarios">
+              <div class="comentario-card">
+                <div class="estrelas">
+                <img
+                  src="/src/assets/imagens/img/river.avif"
+                  class="card-img"
+                  alt="Imagem da notícia"
+                />
+                </div>
+                <p1
+                  >River Plate fecha 2025 com dispensas e pode depender de titulo do Boca para jogar Libertadores.</p1
+                >
+                <p class="autor">- Esportes</p>
+                <a
+                  href="/src/pages/noticia/noticia.html"
+                  class="text-secondary font-semibold hover:text-primary transition duration-300 text-sm"
+                >
+                  Continuar lendo &rarr;
+                </a>
+              </div>
+            </div>
+
+
+              <div class="comentario-card">
+                <div class="estrelas">
+                <img
+                  src="/src/assets/imagens/img/flamengo.avif"
+                  class="card-img"
+                  alt="Imagem da notícia"
+                />
+                </div>
+                <p1
+                  >Flamengo definiu estratégia do time titular com conversas e
+                  espera elenco quase completo na final.</p1
+                >
+                <p class="autor">- Esportes</p>
+                <a
+                  href="/src/pages/noticia/noticia.html"
+                  class="text-secondary font-semibold hover:text-primary transition duration-300 text-sm"
+                >
+                  Continuar lendo &rarr;
+                </a>
+              </div>
+
+              <div class="comentario-card">
+                <div class="estrelas">
+                  <img
+                    src="/src/assets/imagens/img/cbf.avif"
+                    class="card-img"
+                    alt="Imagem da notícia"
+                  />
+                </div>
+                <p1
+                  >Presidente da CBF rebate fala de Abel, do Palmeiras, sobre
+                  arbitragem.</p1
+                >
+                <p class="autor">- Esportes</p>
+                <a
+                  href="/src/pages/noticia/noticia.html"
+                  class="text-secondary font-semibold hover:text-primary transition duration-300 text-sm"
+                >
+                  Continuar lendo &rarr;
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+
+<div class="three-column-grid">
+
+        <div class="grid-item">
+            <h2 class="section-title economy-title">Economia</h2>
+            <div class="card economy-card">
+                <div class="ibovespa-data">
+                    <p class="indice-value">Ibovespa</p>
+                    <p class="indice-detail">158.296pts (+2339,50)</p>
+                    <div class="variation">
+                        <span class="arrow">▲</span>
+                        <span class="percentage">1.53%</span>
+                    </div>
+                </div>
+
+                <hr class="separator">
+
+                <div class="moedas-data">
+                    <div class="moedas-header">
+                        <p>MOEDAS</p>
+                        <p class="compra-label">COMPRA</p>
+                    </div>
+
+                    <div class="currency-item">
+                        <p class="currency-name">Dólar Comercial</p>
+                        <p class="currency-price">R$ 5,340</p>
+                    </div>
+
+                    <div class="currency-item">
+                        <p class="currency-name">Euro Comercial</p>
+                        <p class="currency-price">R$ 6,189</p>
+                    </div>
+                </div>
+
+                <div class="footer-data">
+                    <p class="update-info">atualizado 26/11/2025 15h38</p>
+                    <p class="source-info">fonte: <img src="/src/assets/imagens/img/valor pro.png" alt="logo-valor" class="logo-valor"></p>
+                </div>
+            </div>
+            <button class="btn journalism-btn">Mais Jornalismo</button>
+        </div>
+
+        <div class="grid-item">
+            <h2 class="section-title agenda-title">Agenda</h2>
+            <div class="card agenda-card">
+                <h3>Jogos de hoje</h3>
+                
+                <div class="game-item">
+                    <p class="game-league">Champions League</p>
+                    <div class="game-details">
+                        <div class="team">
+                            <img src="/src/assets/imagens/img/ars.jpg" alt="ARS logo">
+                            <span>ARS</span>
+                        </div>
+                        <span class="game-time">17:00</span>
+                        <div class="team team-right">
+                            <span>BAY</span>
+                            <img src="/src/assets/imagens/img/BAY.jpg" alt="BAY logo">
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="game-item">
+                    <p class="game-league">Champions League</p>
+                    <div class="game-details">
+                        <div class="team">
+                            <img src="/src/assets/imagens/img/Olympiacos.jpg" alt="OLY logo">
+                            <span>OLY</span>
+                        </div>
+                        <span class="game-time">17:00</span>
+                        <div class="team team-right">
+                            <span>MAD</span>
+                            <img src="/src/assets/imagens/img/mad.webp" alt="MAD logo">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="game-item last-game">
+                    <p class="game-league">Campeonato Brasileiro</p>
+                    <div class="game-details">
+                        <div class="team">
+                            <img src="/src/assets/imagens/img/RBB.jpg" alt="RBB logo">
+                            <span>RBB</span>
+                        </div>
+                        <span class="game-time">19:00</span>
+                        <div class="team team-right">
+                            <span>FOR</span>
+                            <img src="/src/assets/imagens/img/FOR.png" alt="FOR logo">
+                        </div>
+                    </div>
+                </div>
+
+                <a href="#" class="more-link">Mais jogos ></a>
+            </div>
+            <button class="btn sports-btn">Mais Esportes</button>
+        </div>
+
+        <div class="grid-item">
+            <h2 class="section-title horoscopo-title">Horóscopo</h2>
+            <div class="card horoscopo-card">
+                <div class="horoscopo-header">
+                    <div class="sign-icon-container">
+                        <span class="sign-icon">♈</span>
+                    </div>
+                    <div>
+                        <p class="sign-name">Áries</p>
+                        <p class="sign-date">21/03 a 19/04</p>
+                    </div>
+                    <span class="personare-link">Personare</span>
+                </div>
+
+                <p class="horoscopo-text">
+                    Áries, o céu indica que a área de amizades pede reflexão. Preste atenção em possíveis atitudes...
+                </p>
+
+                <div class="zodiac-icons-row">
+                    <span class="zodiac-icon active">♈</span>
+                    <span class="zodiac-icon">♉</span>
+                    <span class="zodiac-icon">♊</span>
+                    <span class="zodiac-icon">♋</span>
+                    <span class="zodiac-icon">♌</span>
+                    <span class="zodiac-icon">♍</span>
+                    <span class="zodiac-icon">♎</span>
+                    <span class="zodiac-icon">♏</span>
+                    <span class="zodiac-icon">♐</span>
+                    <span class="zodiac-icon">♑</span>
+                    <span class="zodiac-icon">♒</span>
+                    <span class="zodiac-icon">♓</span>
+                </div>
+                
+                <a href="#" class="complete-link">Previsão completa ></a>
+            </div>
+            <button class="btn entertainment-btn">Mais Entretenimento</button>
+        </div>
+    </div>
+
+    
+<footer>
+        <div class="container">
+            <div class="social-links">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-whatsapp"></i></a>
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+            </div>
+            <p>&copy; 2025 FisioClin – Dra. Raissa Fernandes. Todos os direitos reservados. | Fisioterapia Especializada.</p>
+        </div>
+    </footer>
+
+  </body>
+</html>

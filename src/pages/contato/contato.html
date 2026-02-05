@@ -1,0 +1,150 @@
+<!-- Página de Contato - contato.html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contato - Radar News</title>
+  <link rel="stylesheet" href="/src/styles/global.css" />
+    <link rel="stylesheet" href="/src/pages/jogos/jogos.css" />
+    <link rel="stylesheet" href="/src/pages/noticia/noticia.css" />
+    <link rel="stylesheet" href="/src/pages/contato/contato.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+</head>
+<body>
+    <header>
+      <div class="container">
+        <div class="logo">
+          <i class="fas fa-newspaper" aria-hidden="true"></i>
+          <span class="sr-only">Notícias</span>
+
+          <h1>Radar News</h1>
+        </div>
+        <nav>
+          <ul>
+            <li><a href="/src/pages/jogos/jogos.html" class="btn btn-cta">Jogos</a></li>
+            <li><a href="/src/pages/noticia/noticia.html" class="btn btn-cta">Notícias</a></li>
+            <li><a href="/src/pages/economia/economia.html" class="btn btn-cta">Economia</a></li>
+            <li><a href="/src/pages/esportes/esportes.html" class="btn btn-cta">Esportes</a></li>
+            <li><a href="/src/pages/contato/contato.html" class="btn btn-cta">CONTATO</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+<div class="container1">
+    <h2>Entre em Contato</h2>
+
+    <form method="post" action="processa_contato.php" enctype="multipart/form-data">
+
+        <!-- Nome -->
+        <label for="nome">Nome Completo:</label>
+        <input type="text" 
+               id="nome" 
+               name="nome" 
+               placeholder="Digite seu nome"
+               required
+               pattern="[A-Za-zÀ-ÿ\s]{3,}"
+               title="Digite apenas letras. Mínimo 3 caracteres.">
+
+        <!-- Email -->
+        <label for="email">Email:</label>
+        <input type="email"
+               id="email"
+               name="email"
+               required
+               placeholder="seuemail@exemplo.com">
+
+        <!-- Telefone -->
+        <label for="telefone">Telefone:</label>
+        <input type="text"
+               id="telefone"
+               name="telefone"
+               required
+               placeholder="(99) 99999-9999"
+               pattern="\([0-9]{2}\)\s?[0-9]{5}-[0-9]{4}"
+               title="Formato correto: (99) 99999-9999">
+
+        <!-- Assunto -->
+        <label for="assunto">Assunto:</label>
+        <select id="assunto" name="assunto" required>
+            <option value="">Selecione...</option>
+            <option value="duvida">Dúvida</option>
+            <option value="suporte">Suporte Técnico</option>
+            <option value="elogio">Elogio</option>
+            <option value="reclamacao">Reclamação</option>
+        </select>
+
+        <!-- Tipo de contato (radio) -->
+        <label>Tipo de Contato:</label>
+        <div class="radio-group">
+            <input type="radio" name="tipo" value="pessoal" required> Pessoal <br>
+            <input type="radio" name="tipo" value="profissional"> Profissional <br>
+            <input type="radio" name="tipo" value="empresa"> Empresa
+        </div>
+
+        <!-- Mensagem -->
+        <label for="mensagem">Mensagem:</label>
+        <textarea id="mensagem"
+                  name="mensagem"
+                  rows="6"
+                  required
+                  placeholder="Digite sua mensagem aqui..."></textarea>
+
+        <!-- Anexo -->
+        <label for="arquivo">Anexar arquivo:</label>
+        <input type="file" id="arquivo" name="arquivo">
+
+        <!-- Termos -->
+        <div class="checkbox-group">
+            <input type="checkbox" id="termos" name="termos" required>
+            <label for="termos" style="display: inline;">Aceito os termos de uso</label>
+        </div>
+
+        <button type="submit">Enviar</button>
+
+      
+        <div class="main-content grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <!-- Coluna da Tabela de Horários -->
+        <div class="schedule-card card lg:col-span-1">
+            <h3>Horários de Atendimento</h3>
+            <p>Nossa equipe está disponível nos seguintes horários para suporte e imprensa:</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Dia</th>
+                        <th>Horário</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Segunda a Sexta</td><td>09:00 - 18:00</td></tr>
+                    <tr><td>Sábado</td><td>10:00 - 14:00</td></tr>
+                    <tr><td>Domingo</td><td>Fechado</td></tr>
+                    <tr><td>Feriados Nacionais</td><td>Fechado</td></tr>
+                </tbody>
+            </table>
+            <div class="note">
+                <i class="fas fa-exclamation-triangle mr-2"></i>
+                Para assuntos urgentes ou denúncias fora do horário, envie um email para que possamos responder o mais rápido possível.
+            </div>
+        </div>
+
+    </form>
+</div>
+
+<footer>
+    © 2025 - Página de Contato
+</footer>
+
+</body>
+</html>
